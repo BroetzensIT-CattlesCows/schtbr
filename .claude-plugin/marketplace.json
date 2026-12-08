@@ -1,0 +1,14 @@
+{
+  "name": "foe05",
+  "description": "Skills von foe05",
+  "owner": { "name": "foe05", "url": "https://github.com/foe05" },
+  "plugins": [
+    {
+      "name": "schtbr",
+      "source": "./",
+      "description": "Sichtbarkeit eines Angebots in KI-Antworten und Google prüfen und Maßnahmen mit fertigen Texten erstellen (DACH).",
+      "license": "MIT",
+      "homepage": "https://github.com/broetzensit-cattlescows/schtbr"
+    }
+  ]
+}

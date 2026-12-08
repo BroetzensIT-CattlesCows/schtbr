@@ -1,0 +1,37 @@
+# Baut nach jedem Stand auf main die ZIP für claude.ai und hängt sie an das Release der aktuellen Version.
+# Fester Link auf die neueste ZIP: https://github.com/broetzensit-cattlescows/schtbr/releases/latest/download/schtbr.zip
+name: ZIP für claude.ai
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Tests
+        run: python3 -I -m unittest discover -s tests
+      - name: ZIP bauen
+        run: bash werkzeuge/zip-bauen.sh
+      - name: Release anlegen oder ZIP ersetzen
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          v="$(python3 -I -c 'import json; print(json.load(open(".claude-plugin/plugin.json", encoding="utf-8"))["version"])')"
+          if gh release view "v$v" >/dev/null 2>&1; then
+            gh release upload "v$v" dist/schtbr.zip --clobber
+          else
+            gh release create "v$v" dist/schtbr.zip --target "$GITHUB_SHA" --title "schtbr $v" \
+              --notes "ZIP zum Hochladen als Skill in claude.ai (Anpassen → Skills). Installation in Claude Code: siehe README."
+          fi

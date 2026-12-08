@@ -1,0 +1,9 @@
+{"angebot": "Baulotse", "varianten": ["Baulotse App"], "art": "software",
+ "eingang": {"typ": "website", "quelle": "https://www.baulotse.de/"}, "oeffentlich": true,
+ "domain": "https://www.baulotse.de/", "eigene_adressen": ["github.com/beispiel/baulotse"], "land": "de",
+ "beschreibung": "Baulotse ist eine App für Baustellenfotos und Mängel für kleine Handwerksbetriebe.",
+ "fuer_wen": [{"titel": "Handwerksbetriebe", "beschreibung": "Betriebe mit 2 bis 20 Leuten"}],
+ "problem": "Baustellenfotos landen in WhatsApp-Gruppen und sind später nicht auffindbar",
+ "region": "bundesweit", "preis": "ab 29 € im Monat",
+ "wettbewerber": {"Kranwerk": {"domain": "kranwerk.de", "varianten": ["Kranwerk Pro"]}, "Plankiste": "plankiste.at", "Prüfwerk": "pruefwerk.de"},
+ "nicht_verwechseln_mit": [{"name": "Baulotse GmbH Hamburg", "domain": "baulotse-hamburg.de", "woerter": ["Abbruch", "Entkernung"]}]}

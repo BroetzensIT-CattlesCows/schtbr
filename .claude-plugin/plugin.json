@@ -1,0 +1,11 @@
+{
+  "name": "schtbr",
+  "version": "0.1.0",
+  "description": "Prüft, wie gut ein Angebot (Website, GitHub-Repo, Flyer oder Konzept) über KI-Antworten und Google gefunden wird, und erstellt einen Maßnahmenkatalog mit fertigen Textentwürfen für Deutschland, Österreich und die Schweiz.",
+  "author": {
+    "name": "foe05",
+    "url": "https://github.com/foe05"
+  },
+  "homepage": "https://github.com/broetzensit-cattlescows/schtbr",
+  "license": "MIT"
+}
